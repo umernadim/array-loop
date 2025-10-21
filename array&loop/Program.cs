@@ -60,7 +60,7 @@
 //}
 
 
-//Jagged Array 
+// Jagged Array 
 //char[][] fullName = new char[3][];
 //fullName[0] = new char[9] { 'M', 'u', 'h', 'a', 'm', 'm', 'a', 'd', ' '};
 //fullName[1] = new char[5] { 'U', 'm', 'e', 'r', ' '};
@@ -96,6 +96,32 @@
 //    }
 //}
 //Console.WriteLine("The largest number is: " + max);
+
+
+
+//Count Even Numbers 
+//int[] numbers = new int[] { 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+//int countEven = 0;
+//foreach(var num in numbers)
+//{
+//    if(num % 2 == 0)
+//    {
+//        countEven++;
+//    }
+//}
+
+//Console.WriteLine($"There are {countEven} even numbers in an array");
+
+
+//Average of Numbers 
+//int[] numbers = new int[] { 2, 3, 4, 5, 6 };
+//int avgNum = 0;
+//foreach (var num in numbers)
+//{
+//    avgNum += num ;
+//}
+
+//Console.WriteLine("Average of Numbers: " + (avgNum / numbers.Length));
 
 
 
